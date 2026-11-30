@@ -260,7 +260,7 @@ fbq('track','ViewContent',{content_name:'Esquadro Legalização',content_type:'p
 <script>
 document.querySelectorAll('[data-cta]').forEach(function(a){
   a.addEventListener('click',function(){
-    if(window.fbq){fbq('track','InitiateCheckout',{content_name:'Esquadro Legalização',value:47.00,currency:'BRL'});}
+    if(window.fbq){fbq('trackCustom','CliqueComprar',{content_name:'Esquadro Legalização'});}
   });
 });
 // barra fixa no celular depois da dobra
