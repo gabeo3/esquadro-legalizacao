@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esquadro Legalização — 18 modelos societários em Word + habilidade para a sua IA</title>
+<meta name="description" content="18 modelos societários em Word com numeração automática, passo a passo de cada processo e uma habilidade para ChatGPT, Gemini ou Claude montar o ato no modelo. Para contador de escritório pequeno (RJ e SP).">
+<style>
+:root{--navy:#0b1a2e;--navy2:#13294a;--gold:#d9b073;--gold2:#b8893f;--cream:#faf6ee;--ink:#17202e;--mut:#5b6677;--line:#e4dccb;--ok:#1f6b45;--r:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;height:auto;display:block}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(30px,7vw,52px);letter-spacing:-.01em}
+h2{font-size:clamp(25px,5vw,36px)}h3{font-size:19px}
+.eyebrow{font:600 12px/1 system-ui;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+section{padding:56px 0}
+.alt{background:var(--cream)}
+.btn{display:inline-block;background:var(--gold);color:#1a1205;font-weight:700;text-decoration:none;padding:16px 28px;border-radius:12px;font-size:18px;box-shadow:0 6px 20px rgba(185,137,63,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.block{display:block;text-align:center}
+.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:36px 0 56px}
+.brand{font:700 15px/1 Georgia,serif;letter-spacing:.3em;text-transform:uppercase;margin-bottom:34px}
+.brand small{display:block;color:var(--gold);font:600 10px/1 system-ui;letter-spacing:.3em;margin-top:6px}
+.hero p.lead{font-size:19px;color:#cdd6e4;max-width:560px}
+.hero-grid{display:grid;gap:32px;align-items:center}
+.mock{position:relative;width:100%;max-width:420px;margin:0 auto}
+.mock img{border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.mock .b{position:absolute;width:62%}
+.mock .b1{top:0;left:0;transform:rotate(-5deg)}
+.mock .b2{top:16px;right:0;transform:rotate(4deg)}
+.mock{aspect-ratio:1/.95}
+.sub{font-size:14px;color:#9fb0c8;margin-top:12px}
+@media(min-width:800px){.hero-grid{grid-template-columns:1.1fr .9fr}}
+.dor li,.chk li{margin:10px 0}
+.dor{padding-left:0;list-style:none}.dor li{padding-left:30px;position:relative}
+.dor li:before{content:"×";position:absolute;left:0;color:#a33;font-weight:800;font-size:20px;line-height:1.3}
+.chk{padding-left:0;list-style:none}.chk li{padding-left:30px;position:relative}
+.chk li:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.no li:before{content:"–";color:var(--mut)}
+.shots{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:800px){.shots{grid-template-columns:repeat(4,1fr)}}
+figure{margin:0}figure img{border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+figcaption{font-size:13px;color:var(--mut);margin-top:6px}
+.vid{max-width:340px;margin:0 auto;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.demo{display:grid;gap:28px;align-items:center}
+@media(min-width:800px){.demo{grid-template-columns:340px 1fr}}
+.wide{overflow-x:auto;border:1px solid var(--line);border-radius:10px;-webkit-overflow-scrolling:touch}
+.wide img{min-width:900px}
+.list{display:grid;gap:8px 28px;columns:1}
+@media(min-width:700px){.list{grid-template-columns:1fr 1fr}}
+.list div{padding:9px 12px;background:#fff;border:1px solid var(--line);border-radius:8px;font-size:15.5px}
+.list b{color:var(--gold2);font-variant-numeric:tabular-nums;margin-right:6px}
+.cols{display:grid;gap:26px}
+@media(min-width:800px){.cols{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.price{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border-radius:20px;padding:34px 24px;text-align:center;max-width:520px;margin:0 auto}
+.price .v{font:700 64px/1 Georgia,serif;color:var(--gold)}
+.price .v small{font-size:26px}
+.price p{color:#cdd6e4;margin:.4em 0}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;position:relative;padding-right:28px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;color:var(--gold2);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:.6em 0 0;color:#333}
+.note{font-size:14px;color:var(--mut);border-left:3px solid var(--gold);padding:6px 14px;background:#fffaf0;margin-top:20px}
+footer{background:var(--navy);color:#9fb0c8;font-size:13px;padding:30px 0}
+footer a{color:#cdd6e4}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:rgba(11,26,46,.97);padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;transform:translateY(110%);transition:.25s;z-index:9}
+.sticky.on{transform:none}.sticky span{color:#fff;font-weight:700;font-family:Georgia,serif;font-size:20px}
+.sticky .btn{padding:12px 20px;font-size:16px}
+@media(min-width:800px){.sticky{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+var PIXEL_ID='1151169577404176';
+fbq('init',PIXEL_ID);fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Esquadro Legalização',content_type:'product',value:47.00,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1151169577404176&ev=PageView&noscript=1" alt=""></noscript>
+</head>
+<body>
+
+<header class="hero">
+ <div class="w">
+  <div class="brand">Esquadro<small>Legalização</small></div>
+  <div class="hero-grid">
+   <div>
+    <div class="eyebrow">Para contador de escritório pequeno · RJ e SP</div>
+    <h1 style="margin-top:14px">Do caso em texto ao ato societário montado no modelo.</h1>
+    <p class="lead">18 modelos societários em Word, com numeração automática, passo a passo de cada processo e uma habilidade para o seu ChatGPT, Gemini ou Claude montar o contrato para você revisar.</p>
+    <p><a class="btn" data-cta href="https://pay.kiwify.com.br/rcqEL9F">Quero os 18 modelos · R$ 47</a></p>
+    <p class="sub">Pagamento único · acesso depois da confirmação · 7 dias para desistir</p>
+   </div>
+   <div class="mock" aria-hidden="false">
+    <img class="b b1" src="img/01-contrato-social-ltda-pluripessoal-01.webp" alt="Primeira página do modelo de contrato social de Ltda, com campos em amarelo para preencher" width="579" height="819">
+    <img class="b b2" src="img/exemplo-alteracao-consolidacao-slu-01.webp" alt="Exemplo de alteração contratual com consolidação" width="579" height="819">
+   </div>
+  </div>
+ </div>
+</header>
+
+<section>
+ <div class="w">
+  <div class="eyebrow">A rotina</div>
+  <h2>O ato é simples. O que consome a tarde é refazer tudo de novo.</h2>
+  <ul class="dor">
+   <li>Abrir o último contrato do cliente parecido, trocar nome por nome e torcer para não esquecer um.</li>
+   <li>Cláusula renumerada na mão quando um parágrafo some, e o remissivo "conforme a cláusula 7ª" apontando para o lugar errado.</li>
+   <li>Quadro de quotas que não fecha o total depois da terceira alteração.</li>
+   <li>Cada sócio novo, cada transformação, cada incorporação: procurar de novo "o que a Junta pede" e quais documentos reunir.</li>
+  </ul>
+  <p>O Esquadro junta o que um setor de legalização usa no dia a dia: o <b>molde pronto</b>, o <b>passo a passo</b> e uma <b>IA treinada no molde</b>. Você continua sendo quem revisa e assina o trabalho.</p>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="w">
+  <div class="eyebrow">Demonstração</div>
+  <h2>Veja o modelo por dentro</h2>
+  <div class="demo">
+   <div class="vid">
+    <video controls muted playsinline preload="none" poster="img/demo-poster.jpg" width="540" height="764">
+     <source src="img/demo-paginas.mp4" type="video/mp4">
+    </video>
+   </div>
+   <div>
+    <p>Passando as páginas do modelo de contrato social de Ltda: capítulos, cláusulas com fundamento ao lado, quadro de quotas e campos <mark style="background:#ffff00">[PREENCHER]</mark> em amarelo para você não esquecer nenhum.</p>
+    <p>Blocos <b>OPCIONAL</b> saem com um clique e a numeração se ajusta sozinha.</p>
+    <p class="note" style="margin-top:8px">Prévias com dados em branco. Não há ato real de cliente nas imagens.</p>
+   </div>
+  </div>
+  <div class="shots" style="margin-top:34px">
+   <figure><img loading="lazy" src="img/01-contrato-social-ltda-pluripessoal-03.webp" alt="Contrato social de Ltda: capítulo e cláusulas numeradas" width="579" height="819"><figcaption>Contrato social de Ltda</figcaption></figure>
+   <figure><img loading="lazy" src="img/03-alteracao-entrada-saida-socio-04.webp" alt="Alteração contratual por cessão de quotas" width="579" height="819"><figcaption>Alteração por cessão de quotas</figcaption></figure>
+   <figure><img loading="lazy" src="img/12b-incorporacao-alteracao-contratual-incorporadora-05.webp" alt="Alteração contratual da incorporadora" width="579" height="819"><figcaption>Incorporação (4 instrumentos)</figcaption></figure>
+   <figure><img loading="lazy" src="img/16-estatuto-social-associacao-02.webp" alt="Estatuto social de associação" width="579" height="819"><figcaption>Estatuto de associação</figcaption></figure>
+  </div>
+  <h3 style="margin-top:40px">O visual é seu: 6 temas</h3>
+  <p>Marinho, grafite, verde, vinho, preto e branco, e marinho com espaço para a sua logo. A mesma peça, com a cara do seu escritório.</p>
+  <img loading="lazy" src="img/temas.webp" alt="Prancha com seis temas visuais do mesmo contrato social" width="1400" height="1356" style="border-radius:10px;border:1px solid var(--line)">
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <div class="eyebrow">O que vem</div>
+  <h2>18 modelos em Word</h2>
+  <div class="list">
+   <div><b>01</b> Contrato social de Ltda (pluripessoal)</div>
+   <div><b>02</b> Contrato social de SLU</div>
+   <div><b>03</b> Alteração: entrada e saída de sócio (cessão de quotas)</div>
+   <div><b>04</b> Alteração: aumento de capital</div>
+   <div><b>05</b> Alteração: mudança de endereço</div>
+   <div><b>06</b> Alteração: objeto social e CNAE</div>
+   <div><b>07</b> Alteração: administrador</div>
+   <div><b>08</b> Distrato social</div>
+   <div><b>09</b> Transformação de empresário individual/MEI em Ltda</div>
+   <div><b>09b</b> Transformação de empresário individual/MEI em SLU</div>
+   <div><b>10</b> Incorporação: protocolo e justificação</div>
+   <div><b>11</b> Incorporação: ata de reunião de sócios da incorporada</div>
+   <div><b>12</b> Incorporação: ata de reunião de sócios da incorporadora</div>
+   <div><b>12b</b> Incorporação: alteração contratual da incorporadora</div>
+   <div><b>13</b> Associação: ata de constituição</div>
+   <div><b>14</b> Associação: ata de assembleia ordinária</div>
+   <div><b>15</b> Ata de AGE de S.A. (alteração de sede)</div>
+   <div><b>16</b> Associação: estatuto social</div>
+  </div>
+  <p style="margin-top:18px">Todos com capítulos, cláusulas e parágrafos em <b>numeração automática</b>, quadro de quotas com totais, blocos opcionais, <b>consolidação do contrato</b> como padrão nas alterações (quem não quiser, remove o capítulo) e uma página de notas com os fundamentos.</p>
+
+  <div class="cols" style="margin-top:30px">
+   <div class="card">
+    <h3>Passo a passo de cada processo</h3>
+    <ul class="chk"><li>Quando usar o ato</li><li>O que perguntar ao cliente</li><li>Documentos a reunir</li><li>Onde registrar (Junta ou cartório de RCPJ), taxas e prazos</li><li>Exigências comuns e checklist de revisão</li></ul>
+   </div>
+   <div class="card">
+    <h3>Habilidade para a sua IA</h3>
+    <p style="margin-top:0">Para ChatGPT (GPT personalizado ou Projeto), Gemini (Gem) ou Claude (Projeto), com passo a passo de configuração.</p>
+    <ul class="chk"><li>Você descreve o caso em texto; ela pergunta o que falta</li><li>Não inventa CNAE, lei ou dado: marca como pendência</li><li>Devolve o ato montado no modelo, citando o artigo</li><li>Inclui 5 casos de exemplo, do texto ao ato</li></ul>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:26px">
+   <div class="eyebrow" style="color:var(--gold2)">Bônus</div>
+   <h3 style="margin-top:8px">Kit Quadros: o escritório inteiro no Trello</h3>
+   <p>Quadro com 13 colunas por "de quem é a bola" (nós, cliente, órgão), etiquetas de tipo e prazo, planilha de prazos e o checklist ato → licença. Os dados da imagem são fictícios.</p>
+   <div class="wide"><img loading="lazy" src="img/amostra-quadro-trello.webp" alt="Quadro de Trello do Kit Quadros, com 13 colunas e cartões fictícios" width="1400" height="398"></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="w cols">
+  <div>
+   <div class="eyebrow">Para quem é</div>
+   <h2>É para você se…</h2>
+   <ul class="chk"><li>É contador ou legalizador de escritório pequeno e redige atos societários em <b>RJ ou SP</b>.</li><li>Quer parar de refazer formatação e numeração.</li><li>Já usa (ou quer usar) uma IA e quer que ela trabalhe em cima de um molde bom.</li><li>Revisa o que assina e confere com a Junta ou o cartório do seu estado.</li></ul>
+  </div>
+  <div>
+   <div class="eyebrow">Para quem não é</div>
+   <h2>Não é para você se…</h2>
+   <ul class="chk no"><li>Procura parecer jurídico ou quer substituir a análise do caso.</li><li>Espera registro pronto: o ato depende do seu conferir e de cada órgão.</li><li>Atua em outros estados e espera exigências locais: ali o material é modelo-base.</li><li>Quer um sistema de gestão pronto: aqui são modelos, passo a passo e uma habilidade de IA.</li></ul>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="w" style="max-width:720px">
+  <div class="eyebrow">Quem montou</div>
+  <h2>Método de quem coordenou o setor de legalização por 4 anos, em 2 escritórios.</h2>
+  <p>Os modelos nasceram da rotina de um setor de legalização: o que se pergunta ao cliente, o que a Junta devolve em exigência, o que dá retrabalho. Virou molde, processo e checklist.</p>
+  <p class="note">Base legal conferida em 26 e 27/11/2026. A legislação muda: confira sempre a norma vigente e o manual do órgão antes de protocolar.</p>
+ </div>
+</section>
+
+<section class="alt" id="oferta">
+ <div class="w">
+  <div class="price">
+   <div class="eyebrow">Esquadro Legalização</div>
+   <p style="margin-top:14px">18 modelos + processos + habilidade de IA + bônus Kit Quadros</p>
+      <div class="v"><small>R$</small> 47</div>
+   <p>Pagamento único · sem mensalidade</p>
+   <p style="margin:22px 0 6px"><a class="btn block" data-cta href="https://pay.kiwify.com.br/rcqEL9F">Quero os 18 modelos</a></p>
+   <p style="font-size:14px">7 dias para desistir, conforme o CDC (art. 49).</p>
+  </div>
+  <h3 style="text-align:center;margin-top:36px">Garantia de 7 dias</h3>
+  <p style="max-width:620px;margin:0 auto;text-align:center">Compra online tem direito de arrependimento em 7 dias. Não gostou do material, peça a devolução pelo contato da plataforma de pagamento dentro do prazo.</p>
+ </div>
+</section>
+
+<section>
+ <div class="w" style="max-width:760px">
+  <div class="eyebrow">Perguntas</div>
+  <h2>Antes de comprar</h2>
+  <details><summary>Funciona no Word e no Google Docs?</summary><p>Os modelos são arquivos .docx, feitos para o Word. No Google Docs abrem e editam, mas a formatação e a numeração automática podem se comportar um pouco diferente. Se o seu fluxo é Google Docs, abra um modelo antes e confira se o resultado serve para você.</p></details>
+  <details><summary>Serve para RJ e SP?</summary><p>RJ e SP são os estados declarados no material. Para outros estados os modelos são uma base: você adapta e confere com a Junta local.</p></details>
+  <details><summary>Preciso de advogado?</summary><p>Contrato social e alterações de Ltda e SLU você mesmo conduz, como já faz. Para associação e S.A. o material recomenda visto de advogado. Em qualquer caso, o modelo é base de trabalho e não substitui a análise do caso concreto.</p></details>
+  <details><summary>A IA acerta tudo?</summary><p>Não. A IA pode errar. A habilidade foi escrita para perguntar o que falta, citar o artigo e marcar pendência em vez de inventar, mas quem revisa e responde pelo ato é você.</p></details>
+  <details><summary>Como eu recebo?</summary><p>Depois da confirmação do pagamento você recebe o acesso à pasta com os modelos em Word, o passo a passo, a habilidade de IA e o bônus. O acesso chega pela própria plataforma de pagamento.</p></details>
+  <details><summary>Posso mudar as cores e colocar minha logo?</summary><p>Sim. O visual tem temas configuráveis e uma versão com espaço para logo.</p></details>
+  <details><summary>Tem mensalidade?</summary><p>Não. Pagamento único de R$ 47.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias para desistir, conforme o art. 49 do CDC.</p></details>
+  <p style="text-align:center;margin-top:34px"><a class="btn" data-cta href="https://pay.kiwify.com.br/rcqEL9F">Quero os 18 modelos · R$ 47</a></p>
+ </div>
+</section>
+
+<footer>
+ <div class="w">
+  <p><b>Aviso:</b> material em formato de modelo-base. Não constitui parecer jurídico, não garante registro nem aprovação por Junta Comercial ou cartório, e não substitui a análise do caso concreto. Confira a legislação e o manual do órgão vigentes. Os dados das imagens são fictícios.</p>
+  <p>Esquadro Legalização · Contato: <a href="mailto:legalops06@gmail.com">legalops06@gmail.com</a> · <a href="termos.html">Termos de uso</a> · <a href="privacidade.html">Política de privacidade</a></p>
+ </div>
+</footer>
+
+<div class="sticky" id="sticky"><span>R$ 47</span><a class="btn" data-cta href="https://pay.kiwify.com.br/rcqEL9F">Quero os 18 modelos</a></div>
+
+<script>
+document.querySelectorAll('[data-cta]').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(window.fbq){fbq('track','InitiateCheckout',{content_name:'Esquadro Legalização',value:47.00,currency:'BRL'});}
+  });
+});
+// barra fixa no celular depois da dobra
+var s=document.getElementById('sticky');
+addEventListener('scroll',function(){s.classList.toggle('on',scrollY>600)},{passive:true});
+</script>
+</body>
+</html>
